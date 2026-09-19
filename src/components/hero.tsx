@@ -1,3 +1,4 @@
+import codeberg from "@/assets/icons/codeberg.svg";
 import github from "@/assets/icons/github.svg";
 import githubLight from "@/assets/icons/github-light.svg";
 import gitlab from "@/assets/icons/gitlab.svg";
@@ -33,6 +34,10 @@ export const Hero = () => {
               alt="gitlab logo"
               className="w-6 md:w-12 h-6 md:h-12"
             />
+          </a>
+
+          <a href="https://codeberg.org/wesenseged/" target="_blank" rel="noopener noreferrer">
+            <img src={codeberg} alt="codeberg logo" className="w-6 md:w-12 h-6 md:h-12" />
           </a>
         </div>
       </div>
