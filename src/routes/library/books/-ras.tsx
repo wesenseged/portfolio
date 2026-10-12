@@ -35,9 +35,8 @@ export const ras: BookPost = {
       <p>
         The book talks about a kid whose name is Ras. He is the worst student in the school. In fact
         he always finishes last&mdash;except for one person his best friend. But that doesn't stop
-        him from trying to creating his own world at such a young age. Will he succeed? The book
-        answers all the questions while teaching you to be yourself, follow your heart and follow
-        your own path.
+        him from creating his own world at such a young age. Will he succeed? The book answers all
+        the questions while teaching you to be yourself, follow your heart and follow your own path.
       </p>
       <p>
         This book is something you can't stop reading once you start. The story is amazing and
