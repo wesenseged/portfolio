@@ -11,7 +11,7 @@ interface BlogPost {
 export const baherehasab: BlogPost = {
   slug: "baherehasab",
   title: "Sea of Ideas (ባሕረ ሃሳብ)",
-  date: "10-05-2026",
+  date: "10-13-2026",
   excerpt:
     "Unlike my other blog posts, this one is a little different. A couple of days ago, I wrote a simple program in Zig to calculate...",
   content: (
@@ -25,14 +25,14 @@ export const baherehasab: BlogPost = {
             href="https://codeberg.org/wesenseged/bahre-hasab"
             className="text-[#7e54ff] underline mx-1 font-anek"
           >
-            Bahire Hasab source codee
+            Bahire Hasab source code
           </a>
           .
         </p>
 
         <p>
           That being said, let me walk you through an interesting calendrical system known as
-          <strong>Bahire Hasab</strong>, which translates to "Sea of Ideas." It is used by the
+          <strong> Bahire Hasab</strong>, which translates to "Sea of Ideas." It is used by the
           Ethiopian Orthodox Tewahedo Church to calculate the dates of religious festivals, fasting
           periods, and feast days.
         </p>

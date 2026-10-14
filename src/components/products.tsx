@@ -2,8 +2,8 @@ import bash from "@/assets/icons/bash.svg";
 import clock from "@/assets/icons/clock.svg";
 import lua from "@/assets/icons/lua.png";
 import neovim from "@/assets/icons/neovim.svg";
-import react from "@/assets/icons/react.svg";
 import typescrpit from "@/assets/icons/typescript.svg";
+import zig from "@/assets/icons/zig.svg";
 
 import CardItem from "@/components/ui/card-items";
 import { ExpandableCardDemo } from "@/components/ui/expandable-card-demo";
@@ -33,25 +33,19 @@ export const Products = () => {
       ],
     },
     {
-      title: "create-wsx",
+      title: "bahre-hasab",
       description:
-        "CLI to quickly scaffold React projects with Tailwind, Shadcn UI, Biome, ESLint, and more.",
-      src: react,
+        "Bahire Hasab is the traditional Ethiopian Orthodox Tewahedo Church system used to calculate the dates of religious fasting periods, feasts, and holidays.",
+      src: bash,
       ctaText: "Open",
-      ctaLink: "https://github.com/wesenseged/create-wsx",
+      ctaLink: "https://codeberg.org/wesenseged/bahre-hasab",
       content: () => <div />,
       items: [
         {
           id: 1,
-          name: "Clack",
-          designation: "CLI Framework",
-          image: bash,
-        },
-        {
-          id: 2,
-          name: "Typescript",
-          designation: "Typed JS",
-          image: typescrpit,
+          name: "Zig",
+          designation: "general-purpose programming",
+          image: zig,
         },
       ],
     },

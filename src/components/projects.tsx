@@ -1,9 +1,10 @@
 import buug from "@/assets/icons/buug.png";
+import calendar from "@/assets/icons/calendar-alt-2.svg";
+import cpp from "@/assets/icons/cpp.svg";
 import hono from "@/assets/icons/hono-js.svg";
 import olama from "@/assets/icons/ollama.png";
+import qt from "@/assets/icons/qt.png";
 import react from "@/assets/icons/react.svg";
-import shoes from "@/assets/icons/sneaker.svg";
-import tanstack from "@/assets/icons/tanstack.svg";
 
 import CardItem from "@/components/ui/card-items";
 import { ExpandableCardDemo } from "@/components/ui/expandable-card-demo";
@@ -34,6 +35,28 @@ export const Projects = () => {
       ],
     },
     {
+      title: "Pagume-Widget",
+      description: "This plasmoid displays the current date in Ethiopian Calendar.",
+      src: calendar,
+      ctaText: "Open",
+      ctaLink: "https://github.com/wesenseged/pagume-widget",
+      content: () => <div />,
+      items: [
+        {
+          id: 1,
+          name: "Qt",
+          designation: "UI framework",
+          image: qt,
+        },
+        {
+          id: 2,
+          name: "C++",
+          designation: "Programming language",
+          image: cpp,
+        },
+      ],
+    },
+    {
       title: "AI-Chat",
       description:
         "A real-time AI-powered chat app with authentication and multi-provider AI support.",
@@ -47,22 +70,6 @@ export const Projects = () => {
           name: "React",
           designation: "JavaScript framework",
           image: react,
-        },
-      ],
-    },
-    {
-      title: "Chama",
-      description: "A modern e-commerce app focused on shoes using TanStack and advanced tooling.",
-      src: shoes,
-      ctaText: "Open",
-      ctaLink: "https://github.com/wesenseged/chama",
-      content: () => <div />,
-      items: [
-        {
-          id: 1,
-          name: "TanStack",
-          designation: "Full-stack framework",
-          image: tanstack,
         },
       ],
     },
