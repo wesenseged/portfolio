@@ -49,7 +49,7 @@ export const kdeCont: BlogPost = {
       <video controls={true} className="mb-10">
         <source
           src="https://invent.kde.org/-/project/18430/uploads/923211774445787697fec18ba222a481/plasma_keyboard.mp4"
-          type=""
+          type="video/mp4"
         />
       </video>
     </div>
