@@ -82,7 +82,7 @@ export function ExpandableCardDemo({ cards }: { cards: Card[] }) {
             <motion.div
               layoutId={`card-${active.title}-${id}`}
               ref={ref}
-              className="w-full max-w-[500px]  h-full md:h-fit md:max-h-[90%]  flex flex-col bg-white dark:bg-neutral-900 sm:rounded-3xl overflow-hidden"
+              className="w-full max-w-[500px]  h-full md:h-fit md:max-h-[90%]  flex flex-col bg-neutral-900 sm:rounded-3xl overflow-hidden"
             >
               <motion.div layoutId={`image-${active.title}-${id}`}>
                 <img
@@ -102,13 +102,13 @@ export function ExpandableCardDemo({ cards }: { cards: Card[] }) {
                     </div>
                     <motion.h3
                       layoutId={`title-${active.title}-${id}`}
-                      className="font-grotesk mt-3 mb-3 font-bold text-5xl text-neutral-700 dark:text-neutral-200"
+                      className="font-grotesk mt-3 mb-3 font-bold text-5xl text-neutral-200"
                     >
                       {active.title}
                     </motion.h3>
                     <motion.p
                       layoutId={`description-${active.description}-${id}`}
-                      className="font-anek text-neutral-600 dark:text-neutral-400"
+                      className="font-anek text-neutral-400"
                     >
                       {active.description}
                     </motion.p>
@@ -119,7 +119,7 @@ export function ExpandableCardDemo({ cards }: { cards: Card[] }) {
                     href={active.ctaLink}
                     target="_blank"
                     rel="noreferrer"
-                    className="px-4 py-3 text-sm rounded-md bg-black dark:bg-white text-white dark:text-black"
+                    className="px-4 py-3 text-sm rounded-md bg-white hover:bg-[#F7A41D] text-black"
                   >
                     Visit
                   </motion.a>
@@ -130,7 +130,7 @@ export function ExpandableCardDemo({ cards }: { cards: Card[] }) {
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                     exit={{ opacity: 0 }}
-                    className="text-neutral-600 text-xs md:text-sm lg:text-base h-40 md:h-fit pb-10 flex flex-col items-start gap-4 overflow-auto dark:text-neutral-400 [mask:linear-gradient(to_bottom,white,white,transparent)] [scrollbar-width:none] [-ms-overflow-style:none] [-webkit-overflow-scrolling:touch]"
+                    className=" text-xs md:text-sm lg:text-base h-40 md:h-fit pb-10 flex flex-col items-start gap-4 overflow-auto text-[#F7A41D] [mask:linear-gradient(to_bottom,white,white,transparent)] [scrollbar-width:none] [-ms-overflow-style:none] [-webkit-overflow-scrolling:touch]"
                   >
                     {typeof active.content === "function" ? active.content() : active.content}
                   </motion.div>
@@ -146,7 +146,7 @@ export function ExpandableCardDemo({ cards }: { cards: Card[] }) {
             layoutId={`card-${card.title}-${id}`}
             key={`card-${card.title}-${id}`}
             onClick={() => setActive(card)}
-            className="p-4 flex flex-col md:flex-row justify-between border border-zinc-300 dark:border-zinc-600  items-start hover:bg-neutral-50 dark:hover:bg-neutral-800 rounded-xl cursor-pointer w-80 md:w-[700px] lg:w-[900px]"
+            className="p-4 flex flex-col md:flex-row justify-between border border-zinc-600  items-start hover:bg-neutral-900 rounded-xl cursor-pointer w-80 md:w-[700px] lg:w-[900px]"
           >
             <div className="flex gap-4 flex-col md:flex-row ">
               <motion.div layoutId={`image-${card.title}-${id}`}>
@@ -161,13 +161,13 @@ export function ExpandableCardDemo({ cards }: { cards: Card[] }) {
               <div className="">
                 <motion.h3
                   layoutId={`title-${card.title}-${id}`}
-                  className="font-anek font-medium text-neutral-800 dark:text-neutral-200 text-left"
+                  className="font-anek font-medium  text-neutral-200 text-left"
                 >
                   {card.title}
                 </motion.h3>
                 <motion.p
                   layoutId={`description-${card.description}-${id}`}
-                  className="font-anek text-neutral-600 dark:text-neutral-400 text-left"
+                  className="font-anek text-neutral-400 text-left"
                 >
                   {card.description}
                 </motion.p>
@@ -175,7 +175,7 @@ export function ExpandableCardDemo({ cards }: { cards: Card[] }) {
             </div>
             <motion.button
               layoutId={`button-${card.title}-${id}`}
-              className="font-anek px-4 py-2 text-sm rounded-md bg-gray-100 hover:bg-black hover:text-white text-black mt-4 md:mt-0"
+              className="font-anek px-4 py-2 text-sm rounded-md bg-white hover:bg-[#F7A41D] text-black mt-4 md:mt-0"
             >
               {card.ctaText}
             </motion.button>

@@ -22,7 +22,7 @@ function RouteComponent() {
       <section className="flex flex-col mt-32 space-y-6">
         <h1 className="text-4xl font-grotesk font-semibold">From the Library</h1>
         <p className="font-grotesk text-lg text-muted-foreground">
-          A collection of <b className="text-foreground">books</b> I've read and enjoyed.
+          A collection of <b className=" text-[#F7A41D]">books</b> I've read and enjoyed.
         </p>
         <div className="h-px w-full  bg-zinc-700" />
         <div className="grid grid-cols-4 gap-6 w-full md:w-8/12 mt-10">

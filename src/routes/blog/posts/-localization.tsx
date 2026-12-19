@@ -21,7 +21,7 @@ export const localization: BlogPost = {
         because if I don't, there's a good chance no one else will. There's a quote that says,
         &quot;If I don't do it, someone else will.&quot; I don't agree; that is a poor mindset. We
         shouldn't wait for someone to show up. Just start. Special thanks to
-        <b className="text-[#7e54ff] font-normal mx-1">Albert Astals</b>
+        <b className="text-[#F7A41D] font-normal mx-1">Albert Astals</b>
         for guiding me through all the steps from setting up the enviroment to starting the
         localization process.
       </p>
@@ -37,7 +37,7 @@ export const localization: BlogPost = {
           href="https://mail.kde.org/cgi-bin/mailman/listinfo/kde-l10n-am"
           target="_blank"
           rel="noopener"
-          className="text-[#7e54ff] underline mx-1 font-anek"
+          className="text-[#F7A41D] underline mx-1 font-anek"
         >
           mailing list
         </a>

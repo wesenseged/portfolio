@@ -1,9 +1,10 @@
 import buug from "@/assets/icons/buug.png";
-import calendar from "@/assets/icons/calendar-alt-2.svg";
+import calendar from "@/assets/icons/calendar-1.svg";
+import calendar2 from "@/assets/icons/calendar-2.svg";
 import cpp from "@/assets/icons/cpp.svg";
 import hono from "@/assets/icons/hono-js.svg";
-import olama from "@/assets/icons/ollama.png";
-import qt from "@/assets/icons/qt.png";
+import lua from "@/assets/icons/lua.svg";
+import qt from "@/assets/icons/qt.svg";
 import react from "@/assets/icons/react.svg";
 
 import CardItem from "@/components/ui/card-items";
@@ -57,19 +58,18 @@ export const Projects = () => {
       ],
     },
     {
-      title: "AI-Chat",
-      description:
-        "A real-time AI-powered chat app with authentication and multi-provider AI support.",
-      src: olama,
+      title: "Pagume-nt",
+      description: "Ethiopian calendar widget for noctalia.",
+      src: calendar2,
       ctaText: "Open",
-      ctaLink: "https://ai-chat-zeta-eight.vercel.app/",
+      ctaLink: "https://github.com/wesenseged/pagume-nt",
       content: () => <div />,
       items: [
         {
           id: 1,
-          name: "React",
-          designation: "JavaScript framework",
-          image: react,
+          name: "luau",
+          designation: "Lua based programming language",
+          image: lua,
         },
       ],
     },

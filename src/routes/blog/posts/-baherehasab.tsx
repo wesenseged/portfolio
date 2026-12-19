@@ -23,7 +23,7 @@ export const baherehasab: BlogPost = {
           You can find
           <a
             href="https://codeberg.org/wesenseged/bahre-hasab"
-            className="text-[#7e54ff] underline mx-1 font-anek"
+            className="text-[#F7A41D] underline mx-1 font-anek"
           >
             Bahire Hasab source code
           </a>
@@ -32,9 +32,9 @@ export const baherehasab: BlogPost = {
 
         <p>
           That being said, let me walk you through an interesting calendrical system known as
-          <strong> Bahire Hasab</strong>, which translates to "Sea of Ideas." It is used by the
-          Ethiopian Orthodox Tewahedo Church to calculate the dates of religious festivals, fasting
-          periods, and feast days.
+          <strong className="text-[#F7A41D]"> Bahire Hasab</strong>, which translates to "Sea of
+          Ideas." It is used by the Ethiopian Orthodox Tewahedo Church to calculate the dates of
+          religious festivals, fasting periods, and feast days.
         </p>
 
         <p>
@@ -52,31 +52,33 @@ export const baherehasab: BlogPost = {
 
           <ol className="list-decimal space-y-3 pl-6">
             <li>
-              <strong>Cycle of the Day:</strong> The seven-day week, running from Sunday to
-              Saturday.
+              <strong className="text-[#F7A41D]">Cycle of the Day:</strong> The seven-day week,
+              running from Sunday to Saturday.
             </li>
             <li>
-              <strong>Cycle of the Month:</strong> A solar month is approximately 30 days, while a
-              lunar month alternates between approximately 29 and 30 days.
+              <strong className="text-[#F7A41D]">Cycle of the Month:</strong> A solar month is
+              approximately 30 days, while a lunar month alternates between approximately 29 and 30
+              days.
             </li>
             <li>
-              <strong>Cycle of the Year:</strong> A solar year is approximately 365 days, while a
-              lunar year is approximately 354 days.
+              <strong className="text-[#F7A41D]">Cycle of the Year:</strong> A solar year is
+              approximately 365 days, while a lunar year is approximately 354 days.
             </li>
             <li>
-              <strong>Metonic Cycle:</strong> A period of 19 years, used to relate lunar months to
-              solar years.
+              <strong className="text-[#F7A41D]">Metonic Cycle:</strong> A period of 19 years, used
+              to relate lunar months to solar years.
             </li>
             <li>
-              <strong>Solar Cycle:</strong> A period of 28 years used in calendar calculations.
+              <strong className="text-[#F7A41D]">Solar Cycle:</strong> A period of 28 years used in
+              calendar calculations.
             </li>
             <li>
-              <strong>Cycle of Mahtem:</strong> A period of 76 years.
+              <strong className="text-[#F7A41D]">Cycle of Mahtem:</strong> A period of 76 years.
             </li>
             <li>
-              <strong>Great Easter Cycle:</strong> A period of 532 years, obtained by multiplying
-              the Metonic and solar cycles:
-              <div className="my-2 rounded-lg bg-neutral-100 p-4 text-center dark:bg-neutral-800">
+              <strong className="text-[#F7A41D]">Great Easter Cycle:</strong> A period of 532 years,
+              obtained by multiplying the Metonic and solar cycles:
+              <div className="my-2 rounded-lg p-4 text-center bg-neutral-900">
                 19 × 28 = 532 years
               </div>
             </li>
@@ -94,7 +96,7 @@ export const baherehasab: BlogPost = {
 
           <p>The calculation is:</p>
 
-          <div className="rounded-lg bg-neutral-100 p-4 text-center font-mono dark:bg-neutral-800">
+          <div className="rounded-lg  p-4 text-center font-mono bg-neutral-900">
             Wengelawi = Amete Alem mod 4
           </div>
 
@@ -107,13 +109,13 @@ export const baherehasab: BlogPost = {
             <li>Remainder 3: Luke</li>
           </ul>
 
-          <h3 className="text-xl font-semibold">Example</h3>
+          <h3 className="text-xl font-semibold text-[#F7A41D]">Example</h3>
 
           <p>
             Consider Ethiopian year 2019. Using 5500 as the epoch offset in this example, we obtain:
           </p>
 
-          <div className="space-y-2 rounded-lg bg-neutral-100 p-4 font-mono dark:bg-neutral-800">
+          <div className="space-y-2 rounded-lg  p-4 font-mono bg-neutral-900">
             <p>Amete Alem = 5500 + 2019</p>
             <p>Amete Alem = 7519</p>
             <p>7519 mod 4 = 3</p>
@@ -132,18 +134,18 @@ export const baherehasab: BlogPost = {
 
           <p>The calculation proceeds in four steps:</p>
 
-          <div className="space-y-3 rounded-lg bg-neutral-100 p-4 font-mono text-sm sm:text-base dark:bg-neutral-800">
+          <div className="space-y-3 rounded-lg  p-4 font-mono text-sm sm:text-base bg-neutral-900">
             <p>Abiy Kemer = Amete Alem mod 532</p>
             <p>Maikel Kemer = Abiy Kemer mod 76</p>
             <p>Nius Kemer = Maikel Kemer mod 19</p>
             <p>Wenber = Nius Kemer - 1</p>
           </div>
 
-          <h3 className="text-xl font-semibold">Example</h3>
+          <h3 className="text-xl font-semibold text-[#F7A41D]">Example</h3>
 
           <p>Using Amete Alem = 7519:</p>
 
-          <div className="space-y-2 rounded-lg bg-neutral-100 p-4 font-mono text-sm sm:text-base dark:bg-neutral-800">
+          <div className="space-y-2 rounded-lg  p-4 font-mono text-sm sm:text-base bg-neutral-900">
             <p>Abiy Kemer = 7519 mod 532 = 71</p>
             <p>Maikel Kemer = 71 mod 76 = 71</p>
             <p>Nius Kemer = 71 mod 19 = 14</p>
@@ -161,15 +163,15 @@ export const baherehasab: BlogPost = {
             observances.
           </p>
 
-          <div className="rounded-lg bg-neutral-100 p-4 text-center font-mono dark:bg-neutral-800">
+          <div className="rounded-lg  p-4 text-center font-mono bg-neutral-900">
             Abeqte = (Wenber × 11) mod 30
           </div>
 
-          <h3 className="text-xl font-semibold">Example</h3>
+          <h3 className="text-xl font-semibold text-[#F7A41D]">Example</h3>
 
           <p>Using Wenber = 13:</p>
 
-          <div className="space-y-2 rounded-lg bg-neutral-100 p-4 font-mono dark:bg-neutral-800">
+          <div className="space-y-2 rounded-lg  p-4 font-mono bg-neutral-900">
             <p>Abeqte = (13 × 11) mod 30</p>
             <p>Abeqte = 143 mod 30</p>
             <p>Abeqte = 23</p>
@@ -188,15 +190,15 @@ export const baherehasab: BlogPost = {
 
           <p>First, calculate Metqe using Wenber:</p>
 
-          <div className="rounded-lg bg-neutral-100 p-4 text-center font-mono dark:bg-neutral-800">
+          <div className="rounded-lg  p-4 text-center font-mono bg-neutral-900">
             Metqe = (Wenber × 19) mod 30
           </div>
 
-          <h3 className="text-xl font-semibold">Example</h3>
+          <h3 className="text-xl font-semibold text-[#F7A41D]">Example</h3>
 
           <p>Using the Wenber value calculated earlier, 13:</p>
 
-          <div className="space-y-2 rounded-lg bg-neutral-100 p-4 font-mono dark:bg-neutral-800">
+          <div className="space-y-2 rounded-lg p-4 font-mono bg-neutral-900">
             <p>Metqe = (13 × 19) mod 30</p>
             <p>Metqe = 247 mod 30</p>
             <p>Metqe = 7</p>
@@ -218,7 +220,7 @@ export const baherehasab: BlogPost = {
 
           <p>First, calculate the weekday of Meskerem 1:</p>
 
-          <div className="rounded-lg bg-neutral-100 p-4 font-mono dark:bg-neutral-800">
+          <div className="rounded-lg p-4 font-mono bg-neutral-900">
             <p>M = Amete Alem</p>
             <p>R = floor(M / 4)</p>
             <p>Meskerem 1 = (M + R) mod 7</p>
@@ -273,7 +275,7 @@ export const baherehasab: BlogPost = {
             calculate Metene Rabit using integer division by 4.
           </p>
 
-          <div className="rounded-lg bg-neutral-100 p-4 font-mono dark:bg-neutral-800">
+          <div className="rounded-lg p-4 font-mono bg-neutral-900">
             <p>M = Ethiopian Year + Zemen</p>
             <p>R = floor(M / 4)</p>
             <p>Meskerem 1 = (M + R) mod 7</p>
@@ -283,15 +285,13 @@ export const baherehasab: BlogPost = {
 
           <p>Using Zemen = 5500:</p>
 
-          <div className="space-y-2 rounded-lg bg-neutral-100 p-4 font-mono dark:bg-neutral-800">
+          <div className="space-y-2 rounded-lg p-4 font-mono bg-neutral-900">
             <p>M = 2019 + 5500 = 7519</p>
             <p>R = floor(7519 / 4) = 1879</p>
             <p>Meskerem 1 = (7519 + 1879) mod 7</p>
             <p>Meskerem 1 = 9398 mod 7</p>
             <p>Meskerem 1 = 4</p>
-            <p className="pt-2 font-semibold text-indigo-600 dark:text-indigo-400">
-              Result: Friday
-            </p>
+            <p className="pt-2 font-semibold text-[#F7A410]">Result: Friday</p>
           </div>
 
           <p>
@@ -306,7 +306,7 @@ export const baherehasab: BlogPost = {
             Mebaja Hamer.
           </p>
 
-          <div className="rounded-lg bg-neutral-100 p-4 font-mono dark:bg-neutral-800">
+          <div className="rounded-lg p-4 font-mono bg-neutral-900">
             <p>Sum = Metqe day + Tewsaq day</p>
             <p>Mebaja Hamer = Sum mod 30, if Sum &gt; 30</p>
             <p>Mebaja Hamer = Sum, otherwise</p>
@@ -319,12 +319,12 @@ export const baherehasab: BlogPost = {
             day is 8.
           </p>
 
-          <div className="space-y-2 rounded-lg bg-neutral-100 p-4 font-mono dark:bg-neutral-800">
+          <div className="space-y-2 rounded-lg p-4 font-mono bg-neutral-900">
             <p>Metqe day = 7</p>
             <p>Tewsaq day = 8</p>
             <p>Sum = 7 + 8 = 15</p>
             <p>Mebaja Hamer = 15</p>
-            <p className="pt-2 font-semibold text-indigo-600 dark:text-indigo-400">Result: 15</p>
+            <p className="pt-2 font-semibold text-[#F7A410]">Result: 15</p>
           </div>
 
           <p>
@@ -337,9 +337,9 @@ export const baherehasab: BlogPost = {
             to the conditions in the calendar calculation.
           </p>
 
-          <aside className="rounded-lg border border-neutral-200 p-4 dark:border-neutral-700">
+          <aside className="rounded-lg border p-4 border-neutral-700">
             <h3 className="mb-2 font-semibold">Note</h3>
-            <p className="text-sm leading-6 text-neutral-600 dark:text-neutral-400">
+            <p className="text-sm leading-6 text-neutral-400">
               Weekday calculations use zero-based indexing. The remainder from the modulo operation
               is treated as an index into the weekday array, not as a Tewsaq value. Mebaja Hamer is
               a separate calculation based on the Metqe and Tewsaq day values.
@@ -361,12 +361,12 @@ export const baherehasab: BlogPost = {
 
           <p>Using the values calculated earlier for Ethiopian year 2019:</p>
 
-          <div className="space-y-2 rounded-lg bg-neutral-100 p-4 font-mono dark:bg-neutral-800">
+          <div className="space-y-2 rounded-lg p-4 font-mono bg-neutral-900">
             <p>Metqe day = 7</p>
             <p>Tewsaq day = 8</p>
             <p>Mebaja Hamer = 7 + 8 = 15</p>
             <p className="pt-2">Nenewe = Yekatit 15</p>
-            <p className="font-semibold text-indigo-600 dark:text-indigo-400">Result: Yekatit 15</p>
+            <p className="font-semibold text-[#F7A410]">Result: Yekatit 15</p>
           </div>
 
           <p>
@@ -427,11 +427,11 @@ export const baherehasab: BlogPost = {
             predefined offsets to the Nenewe date. For example, Abiy Tsom is 14 days after Nenewe.
           </p>
 
-          <div className="space-y-2 rounded-lg bg-neutral-100 p-4 font-mono dark:bg-neutral-800">
+          <div className="space-y-2 rounded-lg p-4 font-mono bg-neutral-900">
             <p>Nenewe = Yekatit 15</p>
             <p>Abiy Tsom offset = 14 days</p>
             <p>Abiy Tsom = Yekatit 15 + 14 days</p>
-            <p className="font-semibold text-indigo-600 dark:text-indigo-400">Result: Yekatit 29</p>
+            <p className="font-semibold text-[#F7A410]">Result: Yekatit 29</p>
           </div>
 
           <h3 className="text-xl font-semibold">Conclusion</h3>
@@ -448,7 +448,7 @@ export const baherehasab: BlogPost = {
             code in my
             <a
               href="https://codeberg.org/wesenseged/bahre-hasab"
-              className="text-[#7e54ff] underline mx-1 font-anek"
+              className="text-[#F7A41D] underline mx-1 font-anek"
             >
               Bahire Hasab repository
             </a>

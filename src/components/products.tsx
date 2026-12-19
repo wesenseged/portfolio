@@ -1,7 +1,7 @@
 import bash from "@/assets/icons/bash.svg";
 import clock from "@/assets/icons/clock.svg";
-import lua from "@/assets/icons/lua.png";
-import neovim from "@/assets/icons/neovim.svg";
+import lua from "@/assets/icons/lua.svg";
+import theme from "@/assets/icons/palette.svg";
 import typescrpit from "@/assets/icons/typescript.svg";
 import zig from "@/assets/icons/zig.svg";
 
@@ -53,7 +53,7 @@ export const Products = () => {
       title: "stone.nvim",
       description:
         "A clean, minimal and versatile Neovim colorscheme with base, dark and light variants.",
-      src: neovim,
+      src: theme,
       ctaText: "Open",
       ctaLink: "https://github.com/wesenseged/stone.nvim",
       content: () => <div />,
@@ -75,9 +75,9 @@ export const Products = () => {
   ];
 
   const cardProps = {
-    subTitle: "Products",
-    title: "EXPLORE-MY-PRODUCTS",
-    desc: "some of the digital products that i worked on as side projects, explore and try it now",
+    subTitle: "Terminal",
+    title: "MY-CLI-TOOLS",
+    desc: "some of my cli tools that i worked on as side projects, explore and try it now",
   };
 
   return (

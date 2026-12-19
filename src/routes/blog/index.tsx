@@ -15,7 +15,7 @@ const Blog = ({ slug, title, date, excerpt }: BlogType) => (
     <div className="flex items-center space-x-2">
       <Dot />
       <Link to="/blog/$slug" params={{ slug }}>
-        <h1 className=" text-xl font-medium hover:underline">{title}</h1>
+        <h1 className=" text-xl font-medium hover:underline text-[#F7A41D]">{title}</h1>
       </Link>
     </div>
     <div className="text-muted-foreground text-lg ml-8 font-anek w-2/3">{excerpt}</div>
@@ -28,7 +28,7 @@ function RouteComponent() {
       <section className="flex flex-col mt-32 space-y-6">
         <h1 className="text-4xl font-grotesk font-semibold">From the blog</h1>
         <p className="font-grotesk text-lg text-muted-foreground">
-          Nothing <b className="text-foreground">deep,</b> just some thoughts.
+          Nothing <b className="text-[#F7A41D]">deep,</b> just some thoughts.
         </p>
         <div className="h-px w-full bg-zinc-700" />
         {blogs.map((blog) => (

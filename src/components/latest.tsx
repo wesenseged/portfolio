@@ -1,7 +1,7 @@
-import calendar from "@/assets/icons/calendar.png";
 import cpp from "@/assets/icons/cpp.svg";
-import bible from "@/assets/icons/Ebible.png";
-import qt from "@/assets/icons/qt.png";
+import bible from "@/assets/icons/io.github.wesenseged.Amharic-bible.svg";
+import calendar from "@/assets/icons/io.github.wesenseged.Pagume.svg";
+import qt from "@/assets/icons/qt.svg";
 import yeneta from "@/assets/icons/yeneta.png";
 
 import CardItem from "@/components/ui/card-items";
@@ -11,13 +11,13 @@ export const Latest = () => {
   const bibleStats = [
     { id: 1, title: "Size", data: "2 MiB" },
     { id: 2, title: "Age", data: "3+" },
-    { id: 3, title: "Installs", data: "2000+" },
+    { id: 3, title: "Installs", data: "2650+" },
     { id: 4, title: "Free", data: "GPL-3.0" },
   ];
   const pagumeStats = [
     { id: 1, title: "Size", data: "681 KiB" },
     { id: 2, title: "Age", data: "3+" },
-    { id: 3, title: "Installs", data: "590+" },
+    { id: 3, title: "Installs", data: "750+" },
     { id: 4, title: "Free", data: "GPL-3.0" },
   ];
 
@@ -39,10 +39,7 @@ export const Latest = () => {
       content: () => (
         <div className="font-grotesk grid grid-cols-4 items-start gap-4 w-full">
           {bibleStats.map((stat) => (
-            <div
-              key={stat.id}
-              className="flex flex-col rounded-lg bg-zinc-200 dark:bg-zinc-700 p-2 items-center"
-            >
+            <div key={stat.id} className="flex flex-col rounded-lg bg-black p-2 items-center">
               <div>{stat.title}</div>
               <div className="font-semibold text-foreground">{stat.data}</div>
             </div>
@@ -73,10 +70,7 @@ export const Latest = () => {
       content: () => (
         <div className="font-grotesk grid grid-cols-4 items-start gap-4 w-full">
           {pagumeStats.map((stat) => (
-            <div
-              key={stat.id}
-              className="flex flex-col rounded-lg bg-zinc-200 dark:bg-zinc-700 p-2 items-center"
-            >
+            <div key={stat.id} className="flex flex-col rounded-lg bg-black p-2 items-center">
               <div>{stat.title}</div>
               <div className="font-semibold text-foreground">{stat.data}</div>
             </div>
@@ -107,12 +101,9 @@ export const Latest = () => {
       content: () => (
         <div className="font-grotesk grid grid-cols-4 items-start gap-4 w-full">
           {yenetaStats.map((stat) => (
-            <div
-              key={stat.id}
-              className="flex flex-col rounded-lg bg-zinc-200 dark:bg-zinc-700 p-2 items-center"
-            >
+            <div key={stat.id} className="flex flex-col rounded-lg bg-black p-2 items-center">
               <div>{stat.title}</div>
-              <div className="font-semibold text-black dark:text-white">{stat.data}</div>
+              <div className="font-semibold text-foreground">{stat.data}</div>
             </div>
           ))}
         </div>

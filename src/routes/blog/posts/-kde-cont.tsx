@@ -24,11 +24,11 @@ export const kdeCont: BlogPost = {
       </p>
       <p>
         One thing I quickly noticed was the lack of localized tools for Ethiopians. Applications
-        like calendar, Amharic bible, Amharic keyboard were either missing or difficult to find.{" "}
-        <b>Wait why a calendar app </b>🤷‍♂️ it's because Ethiopia uses its own calendar system, which
-        is approximately eight years behind the Gregorian calendar and has thirteen months. So I
-        started building those apps; they are not yet in the KDE ecosystem, but they can be found in
-        Flatpak.
+        like calendar, Amharic bible, Amharic keyboard were either missing or difficult to find.
+        <b className="text-[#F7A41D]">Wait why a calendar app </b>🤷‍♂️ it's because Ethiopia uses its
+        own calendar system, which is approximately eight years behind the Gregorian calendar and
+        has thirteen months. So I started building those apps; they are not yet in the KDE
+        ecosystem, but they can be found in Flatpak.
       </p>
       <p>
         My first KDE contribution was on a project called plasma-keyboard, a virtual Keyboard for
@@ -38,7 +38,7 @@ export const kdeCont: BlogPost = {
         <a
           href="https://invent.kde.org/plasma/plasma-keyboard/-/merge_requests/118"
           target="_blank"
-          className="text-[#7e54ff] underline mx-1"
+          className="text-[#F7A41D] underline mx-1"
           rel="noopener"
         >
           plasma-keyboard MR #118

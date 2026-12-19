@@ -1,34 +1,31 @@
 import { createRootRoute, Link, Outlet } from "@tanstack/react-router";
-import { Moon, Sun } from "lucide-react";
-import { useEffect, useState } from "react";
-import { Button } from "@/components/ui/button";
-import { ThemeContext } from "@/components/ui/theme-context";
 
 const RootLayout = () => {
-  const [isDark, setIsDark] = useState(true);
-
-  useEffect(() => {
-    document.documentElement.classList.toggle("dark", isDark);
-  }, [isDark]);
-
   return (
-    <ThemeContext.Provider value={{ isDark, setIsDark }}>
-      <div className="font-anek items-center space-x-6 justify-center flex flex-row ">
-        <Link to="/" className="text-lg [&.active]:font-bold z-30">
+    <>
+      <div className="font-anek  mx-auto space-x-6 w-7/12 items-center flex flex-row">
+        <img src="hbey.jpg" alt="character" className="w-8 h-8 rounded-full my-2 object-cover" />
+        <Link
+          to="/"
+          className="text-lg [&.active]:underline underline-offset-4 decoration-[#F7A41D] decoration-2 hover:underline z-30"
+        >
           Home
         </Link>
-        <Link to="/blog" className="text-lg [&.active]:font-bold">
+        <Link
+          to="/blog"
+          className="text-lg [&.active]:underline underline-offset-4 hover:underline decoration-[#F7A41D] decoration-2 "
+        >
           Blog
         </Link>
-        <Link to="/library" className="text-lg [&.active]:font-bold">
+        <Link
+          to="/library"
+          className="text-lg [&.active]:underline underline-offset-4 hover:underline decoration-[#F7A41D] decoration-2 "
+        >
           Library
         </Link>
-        <Button variant="ghost" onClick={() => setIsDark(!isDark)}>
-          {isDark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
-        </Button>
       </div>
       <Outlet />
-    </ThemeContext.Provider>
+    </>
   );
 };
 
